@@ -1,0 +1,15 @@
+# Base Streamlit theme — keeps the app on-brand before the custom CSS in
+# theme.py paints over it (prevents a flash of default blue on first paint).
+# These mirror the constants in theme.py; if you change the brand red, update
+# primaryColor here too.
+
+[theme]
+primaryColor = "#E2001A"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F4F6F8"
+textColor = "#15191E"
+font = "sans serif"
+
+[server]
+# Friendlier for local runs; harmless when deployed to Streamlit Community Cloud.
+headless = true
